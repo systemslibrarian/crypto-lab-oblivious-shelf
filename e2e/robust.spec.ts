@@ -209,6 +209,17 @@ test('honest queries, dot products, decoding, and payload figures recompute inde
   expect(await numbers('robust-query-total')).toBe(5 * 3 * n);
   expect(await numbers('robust-replies')).toBe(5 * 3);
   expect(await numbers('robust-total')).toBe(5 * 3 * n + 5 * 3);
+
+  const knownCorrect = page.locator('#robust-cost-table tr', {
+    hasText: 'Reconstruct from known-correct replies',
+  });
+  await expect(knownCorrect).toContainText('both 2');
+  await expect(knownCorrect).toContainText('any 2');
+  const unknownFaults = page.locator('#robust-cost-table tr', {
+    hasText: 'Unknown wrong replies + erasures',
+  });
+  await expect(unknownFaults).toContainText('no correction');
+  await expect(unknownFaults).toContainText('2b+u ≤ 3');
 });
 
 test('every pinned fault case reports actual wire values and the coding bound', async ({ page }) => {

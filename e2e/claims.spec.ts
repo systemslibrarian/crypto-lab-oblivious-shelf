@@ -152,8 +152,12 @@ test('scope, research timeline, and legal caveats stay accurate', async ({ page 
   await expect(tradeoffs).toContainText('Dvir and Gopi');
   await expect(tradeoffs).toContainText("Dvir–Gopi's sub-polynomial upper bound");
   await expect(tradeoffs).toContainText('C ≥ (5 − o(1)) log₂ n');
+  await expect(tradeoffs).toContainText('C ≥ (6 − o(1)) log₂ n');
+  await expect(tradeoffs).toContainText('preprint');
   await expect(tradeoffs.getByRole('link', { name: "Wehner and de Wolf's Theorem 10" }))
     .toHaveAttribute('href', 'https://arxiv.org/abs/quant-ph/0403140');
+  await expect(tradeoffs.getByRole('link', { name: "Lee's Cryptology ePrint 2026/1959" }))
+    .toHaveAttribute('href', 'https://eprint.iacr.org/2026/1959');
   await expect(tradeoffs).not.toContainText('ITC 2025 literature summary');
   await expect(tradeoffs).not.toContainText('Microsoft SEAL');
   await expect(tradeoffs).not.toContainText('millions of entries');
@@ -211,8 +215,13 @@ test('the recovered bit is the protocol output and agrees with the catalog', asy
     /\s+/g,
     ' '
   );
+  const entries = await catalogSize(page);
   expect(body).toContain(
     `matches db[${TARGET}] = ${recovered ? '1' : '0'} read directly from the database`
+  );
+  expect(body).toContain('one database bit from two one-bit replies');
+  expect(body).toContain(
+    `${2 * entries} query bits + 2 reply bits = ${2 * entries + 2} algebraic payload bits`
   );
   expect(body, 'a correct run must not print the broken-protocol verdict').not.toContain(
     'DOES NOT MATCH'

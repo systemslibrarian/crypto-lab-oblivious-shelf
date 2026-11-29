@@ -427,13 +427,17 @@ function buildSectionC(): string {
           improving the earlier 2-server <code>O(n<sup>1/3</sup>)</code> upper bound.
         </p>
         <p>
-          Lower bounds remain the open end of the problem. For general 2-server PIR, the
-          best known lower bound is still logarithmic: Wehner and de Wolf prove
-          <code>C ≥ (5 − o(1)) log₂ n</code>; stronger bounds apply only to restricted
-          models. The gap is therefore between that general lower bound and Dvir–Gopi's
+          Lower bounds remain the open end of the problem. Wehner and de Wolf's 2005
+          result established <code>C ≥ (5 − o(1)) log₂ n</code>. A September 2026
+          <strong>preprint</strong> by Keewoo Lee now proves
+          <code>C ≥ (6 − o(1)) log₂ n</code> for information-theoretic 2-server PIR in
+          its standard one-round, fixed-length model with perfect correctness and privacy.
+          The gap is therefore between that newer general lower bound and Dvir–Gopi's
           sub-polynomial upper bound, not the older <code>O(n<sup>1/3</sup>)</code> bound. See
           <a href="https://arxiv.org/abs/quant-ph/0403140">Wehner and de Wolf's Theorem 10</a>
-          for the precise asymptotic statement.
+          for the earlier bound and
+          <a href="https://eprint.iacr.org/2026/1959">Lee's Cryptology ePrint 2026/1959</a>
+          for the preprint improvement.
         </p>
       </div>
 
@@ -1050,7 +1054,10 @@ function renderRecovery(result: ReturnType<typeof pirQuery>, idx: number): strin
     `r<sub>B</sub>(${rb}) = <strong>${rec}</strong></span>` +
     `<span class="result-badge ${badgeClass}">${label}</span>` +
     `<div class="muted" style="margin-top:0.4rem">Checked: ${verdict}.</div>` +
-    `<div class="muted" style="margin-top:0.25rem">One bit crossed the wire, not a record. ` +
+    `<div class="muted" style="margin-top:0.25rem">The patron reconstructed one database bit ` +
+    `from two one-bit replies. This ${result.db.length}-entry round also sent two ` +
+    `${result.db.length}-bit query masks: ${2 * result.db.length} query bits + 2 reply bits = ` +
+    `${2 * result.db.length + 2} algebraic payload bits before transport overhead. ` +
     `The title, author and call number shown on this page come from the catalog copy already in your browser ` +
     `(<code>catalog.ts</code>) and were never requested from either server — the protocol retrieved ` +
     `<code>db[${idx}]</code>, the checked-out flag, and nothing else.</div>`

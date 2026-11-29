@@ -167,7 +167,8 @@ export function buildRobustSection(databaseLength: number): string {
               <tr><th scope="row">All queries</th><td data-cost="baseline-query-total">${costs.baseline.totalQueryBits} bits</td><td data-cost="robust-query-total">${costs.robust.totalQueryBits} bits</td></tr>
               <tr><th scope="row">Full replies</th><td data-cost="baseline-replies">${costs.baseline.fullReplyBits} bits</td><td data-cost="robust-replies">${costs.robust.fullReplyBits} bits</td></tr>
               <tr><th scope="row">Full algebraic payload</th><td data-cost="baseline-total">${costs.baseline.totalBits} bits</td><td data-cost="robust-total">${costs.robust.totalBits} bits</td></tr>
-              <tr><th scope="row">Honest replies required</th><td>both 2</td><td>any 2</td></tr>
+              <tr><th scope="row">Reconstruct from known-correct replies</th><td>both 2</td><td>any 2</td></tr>
+              <tr><th scope="row">Unknown wrong replies + erasures</th><td>no correction</td><td>guaranteed when <code>2b+u ≤ 3</code></td></tr>
               <tr><th scope="row">Private against</th><td>one server</td><td>one server</td></tr>
               <tr><th scope="row">Two query views collude</th><td>target revealed</td><td>target revealed</td></tr>
             </tbody>

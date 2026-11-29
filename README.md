@@ -2,7 +2,7 @@
 
 ## What It Is
 
-crypto-lab-oblivious-shelf implements the basic 2-server XOR Information-Theoretic Private Information Retrieval (IT-PIR) construction from Chor, Goldreich, Kushilevitz, and Sudan (1995), plus a bounded robust-PIR companion. A patron chooses one of 16 books, but either protocol retrieves only that book's one-bit checked-out flag, not its title or full catalog record. The original lesson sends a uniformly random subset to one server and that subset with the target toggled to the other. Robust Shelf instead uses five replicated servers and degree-one unit-vector shares over GF(8), so any two honest answers reconstruct and wrong or missing answers are correctable exactly within `2b + u <= 3`; one query recipient learns nothing about the index, while any two can recover it. Both lessons are one-round browser teaching models whose guarantees require the assumptions stated on the page; they are not deployed private retrieval services.
+crypto-lab-oblivious-shelf implements the basic 2-server XOR Information-Theoretic Private Information Retrieval (IT-PIR) construction from Chor, Goldreich, Kushilevitz, and Sudan (1995), plus a bounded robust-PIR companion. A patron chooses one of 16 books, but either protocol retrieves only that book's one-bit checked-out flag, not its title or full catalog record. The original lesson sends a uniformly random subset to one server and that subset with the target toggled to the other. Robust Shelf instead uses five replicated servers and degree-one unit-vector shares over GF(8), so any two known-correct answers reconstruct; unknown wrong or missing answers are correctable exactly within `2b + u <= 3`. One query recipient learns nothing about the index, while any two can recover it. Both lessons are one-round browser teaching models whose guarantees require the assumptions stated on the page; they are not deployed private retrieval services.
 
 ## When to Use It
 
@@ -53,6 +53,7 @@ The **Robust Shelf** section reuses the selected book and the exact same 16-bit 
 - [Goldberg, *Improving the Robustness of Private Information Retrieval*](https://crysp.uwaterloo.ca/courses/pet/F09/cache/www.cypherpunks.ca/~iang/pubs/robustpir.pdf) — §§1–3; unavailable, incorrect, and colluding-server distinctions plus polynomial answer reconstruction. Stronger extensions in the paper are not claimed here.
 - [Shamir, *How to Share a Secret*](https://dl.acm.org/doi/10.1145/359168.359176) — the polynomial-sharing foundation.
 - [Wehner and de Wolf, *Improved Lower Bounds for Locally Decodable Codes and Private Information Retrieval*](https://arxiv.org/abs/quant-ph/0403140)
+- [Lee, *Information-theoretic two-server PIR requires (6-o(1)) log n bits of communication*](https://eprint.iacr.org/2026/1959) — September 2026 preprint; improves the general lower-bound constant from 5 to 6 in its stated model.
 - [Dvir and Gopi, *2-Server PIR with Sub-polynomial Communication*](https://arxiv.org/abs/1407.6692)
 - [United States Code, 50 U.S.C. § 1861](https://www.govinfo.gov/link/uscode/50/1861)
 - [United States Code, 18 U.S.C. § 2709](https://www.govinfo.gov/link/uscode/18/2709)
