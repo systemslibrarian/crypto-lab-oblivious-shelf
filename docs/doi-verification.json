@@ -1,0 +1,90 @@
+{
+  "checkedUtc": "2026-12-21T10:52:07.247465+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": null,
+      "catalogRowAtCheck": null,
+      "doi": "10.1145/293347.293350",
+      "crossrefDoi": "10.1145/293347.293350",
+      "title": "Private information retrieval",
+      "authors": [
+        "Benny Chor",
+        "Eyal Kushilevitz",
+        "Oded Goldreich",
+        "Madhu Sudan"
+      ],
+      "year": 1998,
+      "publisher": "Association for Computing Machinery (ACM)",
+      "venue": "Journal of the ACM",
+      "volume": "45",
+      "issue": "6",
+      "crossrefPages": "965-981",
+      "officialSource": "https://dl.acm.org/doi/10.1145/293347.293350",
+      "crossrefSource": "https://api.crossref.org/works/10.1145/293347.293350",
+      "editionNote": "The DOI identifies the published journal/proceedings edition. Existing linked author PDFs are separate artifacts; byte equivalence and full scientific review are not asserted.",
+      "catalogIdentityStatus": "unresolved",
+      "publisherLandingStatus": "Publisher landing and linked author PDF unavailable through browsing tool; publisher-deposited Crossref metadata verified."
+    },
+    {
+      "catalogId": "CL16452",
+      "catalogRowAtCheck": 41384,
+      "doi": "10.1007/s00145-007-0424-2",
+      "crossrefDoi": "10.1007/s00145-007-0424-2",
+      "title": "Robust Information-Theoretic Private Information Retrieval",
+      "authors": [
+        "Amos Beimel",
+        "Yoav Stahl"
+      ],
+      "year": 2007,
+      "publisher": "Springer Science and Business Media LLC",
+      "venue": "Journal of Cryptology",
+      "volume": "20",
+      "issue": "3",
+      "crossrefPages": "295-321",
+      "officialSource": "https://link.springer.com/article/10.1007/s00145-007-0424-2",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/s00145-007-0424-2",
+      "editionNote": "The DOI identifies the published journal/proceedings edition. Existing linked author PDFs are separate artifacts; byte equivalence and full scientific review are not asserted."
+    },
+    {
+      "catalogId": "CL18199",
+      "catalogRowAtCheck": 43176,
+      "doi": "10.1109/SP.2007.23",
+      "crossrefDoi": "10.1109/sp.2007.23",
+      "title": "Improving the Robustness of Private Information Retrieval",
+      "authors": [
+        "Ian Goldberg"
+      ],
+      "year": 2007,
+      "publisher": "IEEE",
+      "venue": "2007 IEEE Symposium on Security and Privacy (SP '07)",
+      "volume": null,
+      "issue": null,
+      "crossrefPages": "131-148",
+      "officialSource": "https://doi.org/10.1109/SP.2007.23",
+      "crossrefSource": "https://api.crossref.org/works/10.1109/SP.2007.23",
+      "editionNote": "The DOI identifies the published journal/proceedings edition. Existing linked author PDFs are separate artifacts; byte equivalence and full scientific review are not asserted.",
+      "publisherLandingStatus": "Publisher landing unavailable through browsing tool; publisher-deposited Crossref metadata verified."
+    },
+    {
+      "catalogId": "CL3920",
+      "catalogRowAtCheck": 4178,
+      "doi": "10.1145/359168.359176",
+      "title": "How to share a secret",
+      "authors": [
+        "Adi Shamir"
+      ],
+      "year": 1979,
+      "publisher": "Association for Computing Machinery (ACM)",
+      "venue": "Communications of the ACM",
+      "volume": "22",
+      "issue": "11",
+      "crossrefPages": "612-613",
+      "officialSource": "https://dl.acm.org/doi/10.1145/359168.359176",
+      "crossrefSource": "https://api.crossref.org/works/10.1145/359168.359176",
+      "repositorySource": "https://dspace.mit.edu/entities/publication/91c51bfc-5678-409c-80c5-44ce8fcdbadf",
+      "editionNote": "The DOI identifies the November 1979 CACM article, pages 612–613. The MIT repository provides a separate May 1979 technical memo, MIT-LCS-TM-134, used only to corroborate title and author; no publisher-PDF equivalence inferred.",
+      "publisherLandingStatus": "Unavailable through the browsing tool; publisher-deposited Crossref metadata verified."
+    }
+  ]
+}

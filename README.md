@@ -91,3 +91,16 @@ The unit suite pins the full GF(8) tables and exact fixture, exhaustively checks
 *Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Basic private information retrieval.** Benny Chor et al. Private information retrieval. Journal of the ACM, 1998, pp. 965-981. [doi:10.1145/293347.293350](https://doi.org/10.1145/293347.293350). This DOI identifies the 1998 journal edition; the existing introduction’s 1995 reference is kept distinct.
+- **Robust PIR construction.** Amos Beimel, Yoav Stahl. Robust Information-Theoretic Private Information Retrieval. Journal of Cryptology 20, 2007, pp. 295-321. [doi:10.1007/s00145-007-0424-2](https://doi.org/10.1007/s00145-007-0424-2). Published journal edition of the robust-construction reference already listed by the companion lesson.
+- **Robustness context.** Ian Goldberg. Improving the Robustness of Private Information Retrieval. 2007 IEEE Symposium on Security and Privacy, pp. 131-148. [doi:10.1109/SP.2007.23](https://doi.org/10.1109/SP.2007.23). Published proceedings edition of the robustness paper already cited by the lab.
+- **Polynomial sharing background.** Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613. [doi:10.1145/359168.359176](https://doi.org/10.1145/359168.359176). The polynomial-sharing foundation already listed in the lab’s primary references.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
