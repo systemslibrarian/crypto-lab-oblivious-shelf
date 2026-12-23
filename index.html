@@ -145,16 +145,35 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Published construction references for the basic PIR lesson, robust companion and polynomial sharing.</p>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
     <ul role="list">
-      <li role="listitem"><strong>Basic private information retrieval.</strong> Benny Chor et al. Private information retrieval. Journal of the ACM, 1998, pp. 965-981. <a href="https://doi.org/10.1145/293347.293350" target="_blank" rel="noopener noreferrer">doi:10.1145/293347.293350</a>. This DOI identifies the 1998 journal edition; the existing introduction’s 1995 reference is kept distinct.</li>
-      <li role="listitem"><strong>Robust PIR construction.</strong> Amos Beimel, Yoav Stahl. Robust Information-Theoretic Private Information Retrieval. Journal of Cryptology 20, 2007, pp. 295-321. <a href="https://doi.org/10.1007/s00145-007-0424-2" target="_blank" rel="noopener noreferrer">doi:10.1007/s00145-007-0424-2</a>. Published journal edition of the robust-construction reference already listed by the companion lesson.</li>
-      <li role="listitem"><strong>Robustness context.</strong> Ian Goldberg. Improving the Robustness of Private Information Retrieval. 2007 IEEE Symposium on Security and Privacy, pp. 131-148. <a href="https://doi.org/10.1109/SP.2007.23" target="_blank" rel="noopener noreferrer">doi:10.1109/SP.2007.23</a>. Published proceedings edition of the robustness paper already cited by the lab.</li>
-      <li role="listitem"><strong>Polynomial sharing background.</strong> Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613. <a href="https://doi.org/10.1145/359168.359176" target="_blank" rel="noopener noreferrer">doi:10.1145/359168.359176</a>. The polynomial-sharing foundation already listed in the lab’s primary references.</li>
+      <li><strong>Basic private information retrieval.</strong> Benny Chor et al. Private information retrieval. Journal of the ACM, 1998, pp. 965-981. <a href="https://doi.org/10.1145/293347.293350" target="_blank" rel="noopener noreferrer">doi:10.1145/293347.293350</a>. This DOI identifies the 1998 journal edition; the existing introduction’s 1995 reference is kept distinct.</li>
+      <li><strong>Robust PIR construction.</strong> Amos Beimel, Yoav Stahl. Robust Information-Theoretic Private Information Retrieval. Journal of Cryptology 20, 2007, pp. 295-321. <a href="https://doi.org/10.1007/s00145-007-0424-2" target="_blank" rel="noopener noreferrer">doi:10.1007/s00145-007-0424-2</a>. Published journal edition of the robust-construction reference already listed by the companion lesson.</li>
+      <li><strong>Robustness context.</strong> Ian Goldberg. Improving the Robustness of Private Information Retrieval. 2007 IEEE Symposium on Security and Privacy, pp. 131-148. <a href="https://doi.org/10.1109/SP.2007.23" target="_blank" rel="noopener noreferrer">doi:10.1109/SP.2007.23</a>. Published proceedings edition of the robustness paper already cited by the lab.</li>
+      <li><strong>Polynomial sharing background.</strong> Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613. <a href="https://doi.org/10.1145/359168.359176" target="_blank" rel="noopener noreferrer">doi:10.1145/359168.359176</a>. The polynomial-sharing foundation already listed in the lab’s primary references.</li>
+      <li><strong>Malicious servers and selective abort.</strong> Bar Alon, Amos Beimel. On the Definition of Malicious Private Information Retrieval. 6th Conference on Information-Theoretic Cryptography (ITC 2025), LIPIcs 343, 2025, pp. 8:1-8:23. <a href="https://doi.org/10.4230/LIPIcs.ITC.2025.8" target="_blank" rel="noopener noreferrer">doi:10.4230/LIPIcs.ITC.2025.8</a>. Defines PIR security against servers that deviate from the protocol and shows that some schemes which only detect a bad answer and abort meet the older correct, private and robust property list yet can be attacked through selective abort, while for schemes that must return the right entry despite a malicious minority, the setting of Robust Shelf within its bound, the two definitions agree.</li>
+      <li><strong>Collusion between PIR servers.</strong> Tiantian Gong, Ryan Henry, Alexandros Psomas, Aniket Kate. More is Merrier: Relax the Non-Collusion Assumption in Multi-Server PIR. 2024 IEEE Symposium on Security and Privacy, pp. 4348-4366. <a href="https://doi.org/10.1109/SP54263.2024.00095" target="_blank" rel="noopener noreferrer">doi:10.1109/SP54263.2024.00095</a>. Starts from the weakness the lab&#39;s collusion control and Section D show, that the non-collusion assumption of multi-server PIR is open to covert, undetectable collusion, and designs rewards and penalties on a public bulletin board to deter servers from colluding.</li>
+      <li><strong>Two-server PIR with sub-polynomial communication.</strong> Zeev Dvir, Sivakanth Gopi. 2-Server PIR with Sub-Polynomial Communication. Proceedings of the 47th Annual ACM Symposium on Theory of Computing (STOC 2015), pp. 577-584. <a href="https://doi.org/10.1145/2746539.2746546" target="_blank" rel="noopener noreferrer">doi:10.1145/2746539.2746546</a>. Gives a 2-server scheme with n^O(sqrt(log log n / log n)) communication, below the n^(1/3) of every earlier 2-server scheme, by bringing 3- and 4-server matching-vector schemes down to two servers with polynomial interpolation and partial derivatives; it is the Dvir-Gopi row of Section C&#39;s table.</li>
+      <li><strong>Survey of private information retrieval.</strong> Pranav Shriram Arunachalaramanan, Yue Chen, Ling Ren. Private Information Retrieval: A Tutorial and Survey. Proceedings of the IEEE 114(6), 2026, pp. 809-835. <a href="https://doi.org/10.1109/JPROC.2026.3716615" target="_blank" rel="noopener noreferrer">doi:10.1109/JPROC.2026.3716615</a>. Explains, for readers new to PIR, several schemes that capture the main design paradigms, extends them to keyword and batch queries, and compares their concrete efficiency with guidance on choosing one in practice: a map of the field beyond this lab&#39;s two-server scheme.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+    <!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-patron-shield/">Patron Shield</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-split-point/">Split Point</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-shamir-gate/">Shamir Gate</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-oram-vault/">ORAM Vault</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-psi-gate/">PSI Gate</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-silent-tally/">Silent Tally</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
 <script type="module" src="/src/main.ts"></script>
   </body>

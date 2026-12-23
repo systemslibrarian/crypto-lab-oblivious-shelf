@@ -85,6 +85,77 @@
       "repositorySource": "https://dspace.mit.edu/entities/publication/91c51bfc-5678-409c-80c5-44ce8fcdbadf",
       "editionNote": "The DOI identifies the November 1979 CACM article, pages 612–613. The MIT repository provides a separate May 1979 technical memo, MIT-LCS-TM-134, used only to corroborate title and author; no publisher-PDF equivalence inferred.",
       "publisherLandingStatus": "Unavailable through the browsing tool; publisher-deposited Crossref metadata verified."
+    },
+    {
+      "catalogId": "CL3845",
+      "doi": "10.4230/LIPIcs.ITC.2025.8",
+      "title": "On the Definition of Malicious Private Information Retrieval",
+      "authors": [
+        "Bar Alon",
+        "Amos Beimel"
+      ],
+      "year": 2025,
+      "publisher": "Schloss Dagstuhl – Leibniz Center for Informatics",
+      "venue": "6th Conference on Information-Theoretic Cryptography (ITC 2025), LIPIcs",
+      "volume": "343",
+      "pages": "8:1-8:23",
+      "citation": "Bar Alon, Amos Beimel. On the Definition of Malicious Private Information Retrieval. 6th Conference on Information-Theoretic Cryptography (ITC 2025), LIPIcs 343, 2025, pp. 8:1-8:23.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.4230/LIPIcs.ITC.2025.8",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL15616",
+      "doi": "10.1109/SP54263.2024.00095",
+      "title": "More is Merrier: Relax the Non-Collusion Assumption in Multi-Server PIR",
+      "authors": [
+        "Tiantian Gong",
+        "Ryan Henry",
+        "Alexandros Psomas",
+        "Aniket Kate"
+      ],
+      "year": 2024,
+      "publisher": "IEEE Computer Society",
+      "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+      "pages": "4348-4366",
+      "citation": "Tiantian Gong, Ryan Henry, Alexandros Psomas, Aniket Kate. More is Merrier: Relax the Non-Collusion Assumption in Multi-Server PIR. 2024 IEEE Symposium on Security and Privacy, pp. 4348-4366.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/SP54263.2024.00095",
+      "editionNote": "The catalog row CL15616 lists the 2022 arXiv preprint (doi:10.48550/arXiv.2201.07740); OpenAlex resolves that DOI to this published IEEE S&P 2024 edition, whose DOI is cited.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL11990",
+      "doi": "10.1145/2746539.2746546",
+      "title": "2-Server PIR with Sub-Polynomial Communication",
+      "authors": [
+        "Zeev Dvir",
+        "Sivakanth Gopi"
+      ],
+      "year": 2015,
+      "publisher": "Association for Computing Machinery",
+      "venue": "Proceedings of the 47th Annual ACM Symposium on Theory of Computing (STOC 2015)",
+      "pages": "577-584",
+      "citation": "Zeev Dvir, Sivakanth Gopi. 2-Server PIR with Sub-Polynomial Communication. Proceedings of the 47th Annual ACM Symposium on Theory of Computing (STOC 2015), pp. 577-584.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/2746539.2746546",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL046",
+      "doi": "10.1109/JPROC.2026.3716615",
+      "title": "Private Information Retrieval: A Tutorial and Survey",
+      "authors": [
+        "Pranav Shriram Arunachalaramanan",
+        "Yue Chen",
+        "Ling Ren"
+      ],
+      "year": 2026,
+      "publisher": "Institute of Electrical and Electronics Engineers",
+      "venue": "Proceedings of the IEEE",
+      "volume": "114",
+      "issue": "6",
+      "pages": "809-835",
+      "citation": "Pranav Shriram Arunachalaramanan, Yue Chen, Ling Ren. Private Information Retrieval: A Tutorial and Survey. Proceedings of the IEEE 114(6), 2026, pp. 809-835.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/JPROC.2026.3716615",
+      "checkedUtc": "2026-12-23"
     }
   ]
 }

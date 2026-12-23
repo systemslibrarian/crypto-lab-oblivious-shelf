@@ -79,28 +79,40 @@ npm run test:mutations
 
 The unit suite pins the full GF(8) tables and exact fixture, exhaustively checks every slope vector on a reduced database and every two-server pair, enumerates erasure patterns and nonzero single-answer corruptions, and proves the stale and exceeded-bound paths from actual computations. Browser claims independently recompute the displayed field dot products, decoder candidates, collusion result and communication figures. The accessibility drive opens the new result states at desktop, 380-pixel and 320-pixel widths. The mutation gate begins from an unmodified passing browser/unit baseline, applies concrete source changes one at a time, requires each named owner test to turn red, restores the file exactly and finishes with a clean build.
 
-## Related Demos
+## Further reading
 
-- [crypto-lab-patron-shield](https://systemslibrarian.github.io/crypto-lab-patron-shield/) — IT-PIR applied to full catalog privacy, with a collusion-attack toggle.
-- [crypto-lab-oram-vault](https://systemslibrarian.github.io/crypto-lab-oram-vault/) — Path ORAM hides access patterns rather than a single query index.
-- [crypto-lab-psi-gate](https://systemslibrarian.github.io/crypto-lab-psi-gate/) — private set intersection for contact discovery.
-- [crypto-lab-silent-tally](https://systemslibrarian.github.io/crypto-lab-silent-tally/) — Shamir-based MPC secure sum.
+<!-- BEGIN GENERATED FURTHER READING -->
+
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
+- **Basic private information retrieval.** Benny Chor et al. Private information retrieval. Journal of the ACM, 1998, pp. 965-981. [doi:10.1145/293347.293350](https://doi.org/10.1145/293347.293350). This DOI identifies the 1998 journal edition; the existing introduction’s 1995 reference is kept distinct.
+- **Robust PIR construction.** Amos Beimel, Yoav Stahl. Robust Information-Theoretic Private Information Retrieval. Journal of Cryptology 20, 2007, pp. 295-321. [doi:10.1007/s00145-007-0424-2](https://doi.org/10.1007/s00145-007-0424-2). Published journal edition of the robust-construction reference already listed by the companion lesson.
+- **Robustness context.** Ian Goldberg. Improving the Robustness of Private Information Retrieval. 2007 IEEE Symposium on Security and Privacy, pp. 131-148. [doi:10.1109/SP.2007.23](https://doi.org/10.1109/SP.2007.23). Published proceedings edition of the robustness paper already cited by the lab.
+- **Polynomial sharing background.** Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613. [doi:10.1145/359168.359176](https://doi.org/10.1145/359168.359176). The polynomial-sharing foundation already listed in the lab’s primary references.
+- **Malicious servers and selective abort.** Bar Alon, Amos Beimel. On the Definition of Malicious Private Information Retrieval. 6th Conference on Information-Theoretic Cryptography (ITC 2025), LIPIcs 343, 2025, pp. 8:1-8:23. [doi:10.4230/LIPIcs.ITC.2025.8](https://doi.org/10.4230/LIPIcs.ITC.2025.8). Defines PIR security against servers that deviate from the protocol and shows that some schemes which only detect a bad answer and abort meet the older correct, private and robust property list yet can be attacked through selective abort, while for schemes that must return the right entry despite a malicious minority, the setting of Robust Shelf within its bound, the two definitions agree.
+- **Collusion between PIR servers.** Tiantian Gong, Ryan Henry, Alexandros Psomas, Aniket Kate. More is Merrier: Relax the Non-Collusion Assumption in Multi-Server PIR. 2024 IEEE Symposium on Security and Privacy, pp. 4348-4366. [doi:10.1109/SP54263.2024.00095](https://doi.org/10.1109/SP54263.2024.00095). Starts from the weakness the lab's collusion control and Section D show, that the non-collusion assumption of multi-server PIR is open to covert, undetectable collusion, and designs rewards and penalties on a public bulletin board to deter servers from colluding.
+- **Two-server PIR with sub-polynomial communication.** Zeev Dvir, Sivakanth Gopi. 2-Server PIR with Sub-Polynomial Communication. Proceedings of the 47th Annual ACM Symposium on Theory of Computing (STOC 2015), pp. 577-584. [doi:10.1145/2746539.2746546](https://doi.org/10.1145/2746539.2746546). Gives a 2-server scheme with n^O(sqrt(log log n / log n)) communication, below the n^(1/3) of every earlier 2-server scheme, by bringing 3- and 4-server matching-vector schemes down to two servers with polynomial interpolation and partial derivatives; it is the Dvir-Gopi row of Section C's table.
+- **Survey of private information retrieval.** Pranav Shriram Arunachalaramanan, Yue Chen, Ling Ren. Private Information Retrieval: A Tutorial and Survey. Proceedings of the IEEE 114(6), 2026, pp. 809-835. [doi:10.1109/JPROC.2026.3716615](https://doi.org/10.1109/JPROC.2026.3716615). Explains, for readers new to PIR, several schemes that capture the main design paradigms, extends them to keyword and batch queries, and compares their concrete efficiency with guidance on choosing one in practice: a map of the field beyond this lab's two-server scheme.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Patron Shield](https://systemslibrarian.github.io/crypto-lab-patron-shield/)
+- [Split Point](https://systemslibrarian.github.io/crypto-lab-split-point/)
+- [Shamir Gate](https://systemslibrarian.github.io/crypto-lab-shamir-gate/)
+- [ORAM Vault](https://systemslibrarian.github.io/crypto-lab-oram-vault/)
+- [PSI Gate](https://systemslibrarian.github.io/crypto-lab-psi-gate/)
+- [Silent Tally](https://systemslibrarian.github.io/crypto-lab-silent-tally/)
+
+<!-- END GENERATED RELATED DEMOS -->
 
 ---
 
 *Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
-
-## Further reading
-
-<!-- BEGIN GENERATED FURTHER READING -->
-
-- **Basic private information retrieval.** Benny Chor et al. Private information retrieval. Journal of the ACM, 1998, pp. 965-981. [doi:10.1145/293347.293350](https://doi.org/10.1145/293347.293350). This DOI identifies the 1998 journal edition; the existing introduction’s 1995 reference is kept distinct.
-- **Robust PIR construction.** Amos Beimel, Yoav Stahl. Robust Information-Theoretic Private Information Retrieval. Journal of Cryptology 20, 2007, pp. 295-321. [doi:10.1007/s00145-007-0424-2](https://doi.org/10.1007/s00145-007-0424-2). Published journal edition of the robust-construction reference already listed by the companion lesson.
-- **Robustness context.** Ian Goldberg. Improving the Robustness of Private Information Retrieval. 2007 IEEE Symposium on Security and Privacy, pp. 131-148. [doi:10.1109/SP.2007.23](https://doi.org/10.1109/SP.2007.23). Published proceedings edition of the robustness paper already cited by the lab.
-- **Polynomial sharing background.** Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613. [doi:10.1145/359168.359176](https://doi.org/10.1145/359168.359176). The polynomial-sharing foundation already listed in the lab’s primary references.
-
-<!-- END GENERATED FURTHER READING -->
-
-The page and this list share `src/reading.json`. Run `npm run reading:write` after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

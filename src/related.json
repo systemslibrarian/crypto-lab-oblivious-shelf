@@ -1,0 +1,8 @@
+[
+  { "id": "patron-shield", "title": "Patron Shield" },
+  { "id": "split-point", "title": "Split Point" },
+  { "id": "shamir-gate", "title": "Shamir Gate" },
+  { "id": "oram-vault", "title": "ORAM Vault" },
+  { "id": "psi-gate", "title": "PSI Gate" },
+  { "id": "silent-tally", "title": "Silent Tally" }
+]
