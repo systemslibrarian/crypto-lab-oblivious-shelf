@@ -61,6 +61,6 @@
     "doi": "10.1109/JPROC.2026.3716615",
     "catalogId": "CL046",
     "checkedUtc": "2026-12-23",
-    "note": "Explains, for readers new to PIR, several schemes that capture the main design paradigms, extends them to keyword and batch queries, and compares their concrete efficiency with guidance on choosing one in practice: a map of the field beyond this lab's two-server scheme."
+    "note": "Explains, for readers new to PIR, several schemes that capture the main design paradigms, extends them to keyword and batch queries, and compares their concrete efficiency with guidance on choosing one in practice: a map of the field beyond the two information-theoretic schemes this lab runs."
   }
 ]
