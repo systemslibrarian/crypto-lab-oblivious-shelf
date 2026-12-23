@@ -30,6 +30,7 @@ initThemeToggle();
 initCatalogCards();
 initQueryPanel();
 initRobustSection(DB, () => selectedIndex);
+initExhibitStrip();
 
 // ================================================================
 // HTML BUILDER
@@ -37,12 +38,14 @@ initRobustSection(DB, () => selectedIndex);
 function buildHTML(): string {
   return `
     ${buildHeader()}
-    <nav class="section-nav" aria-label="Page sections">
-      <a href="#section-a">A: What is IT-PIR?</a>
-      <a href="#section-b">B: Live Demo</a>
-      <a href="#section-c">C: Communication Cost</a>
-      <a href="#section-d">D: Librarian's Dilemma</a>
-      <a href="#section-e">E: Robust Shelf</a>
+    <nav class="exhibit-strip" aria-label="Exhibits">
+      <ol role="list">
+        <li><a class="exhibit-strip-item" href="#section-a"><span class="exhibit-strip-num" aria-hidden="true">01</span> What is IT-PIR?</a></li>
+        <li><a class="exhibit-strip-item" href="#section-b"><span class="exhibit-strip-num" aria-hidden="true">02</span> Live Demo</a></li>
+        <li><a class="exhibit-strip-item" href="#section-c"><span class="exhibit-strip-num" aria-hidden="true">03</span> Communication Cost</a></li>
+        <li><a class="exhibit-strip-item" href="#section-d"><span class="exhibit-strip-num" aria-hidden="true">04</span> Librarian's Dilemma</a></li>
+        <li><a class="exhibit-strip-item" href="#section-e"><span class="exhibit-strip-num" aria-hidden="true">05</span> Robust Shelf</a></li>
+      </ol>
     </nav>
     <main id="main-content">
     ${buildSectionA()}
@@ -55,7 +58,6 @@ function buildHTML(): string {
     <hr class="section-divider" />
     ${buildRobustSection(DB_SIZE)}
     </main>
-    ${buildFooter()}
   `;
 }
 
@@ -66,9 +68,6 @@ function buildHeader(): string {
   return `
     <div class="site-header" id="top">
       <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">🌙</button>
-      <p class="breadcrumb">
-        <a href="https://systemslibrarian.github.io/crypto-lab/">← crypto-lab portfolio</a>
-      </p>
       <header class="cl-hero">
         <div class="cl-hero-main">
           <h1 class="cl-hero-title">Oblivious Shelf</h1>
@@ -659,30 +658,31 @@ function buildSectionD(): string {
 }
 
 // ================================================================
-// FOOTER
+// EXHIBIT STRIP
 // ================================================================
-function buildFooter(): string {
-  return `
-    <footer class="site-footer">
-      <p class="scripture">
-        "So whether you eat or drink or whatever you do, do it all for the glory of God."
-        — 1 Corinthians 10:31
-      </p>
-      <p class="back-link">
-        Part of the <a href="https://systemslibrarian.github.io/crypto-lab/">crypto-lab portfolio</a> ·
-        <a href="https://systemslibrarian.github.io/crypto-lab-patron-shield/">Patron Shield</a> ·
-        <a href="https://systemslibrarian.github.io/crypto-lab-silent-tally/">Silent Tally</a> ·
-        <a href="https://systemslibrarian.github.io/crypto-lab-shamir-gate/">Shamir Gate</a>
-      </p>
-      <p class="back-link">
-        Related demos:
-        <a href="https://systemslibrarian.github.io/crypto-lab-patron-shield/">crypto-lab-patron-shield</a> ·
-        <a href="https://systemslibrarian.github.io/crypto-lab-oram-vault/">crypto-lab-oram-vault</a> ·
-        <a href="https://systemslibrarian.github.io/crypto-lab-psi-gate/">crypto-lab-psi-gate</a> ·
-        <a href="https://systemslibrarian.github.io/crypto-lab-silent-tally/">crypto-lab-silent-tally</a>
-      </p>
-    </footer>
-  `;
+/**
+ * The exhibit strip is a jump menu: each link scrolls to its section, whose
+ * scroll-margin-top clears the sticky top bar. While the page scrolls, the
+ * link of the section being read carries aria-current="true", which the strip
+ * underlines in the accent.
+ */
+function initExhibitStrip(): void {
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.exhibit-strip-item'));
+  const targets = links.map((link) => document.getElementById((link.getAttribute('href') ?? '').slice(1)));
+  if (links.length === 0 || targets.some((t) => !t)) return;
+  const mark = (): void => {
+    let current = 0;
+    targets.forEach((t, i) => {
+      if (t && t.getBoundingClientRect().top <= 120) current = i;
+    });
+    links.forEach((link, i) => {
+      if (i === current) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+  };
+  mark();
+  window.addEventListener('scroll', mark, { passive: true });
+  window.addEventListener('resize', mark);
 }
 
 // ================================================================
